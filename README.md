@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Enterprise+Procurement,+Reimagined;Role-Based+Vendor+Network+Management;RFQ+→+Quotation+→+Approval+→+PO,+End+to+End&center=true&width=600&height=50&vCenter=true&size=20" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=500&size=20&pause=1000&color=339933&center=true&vCenter=true&width=600&height=50&lines=Enterprise+Procurement,+Reimagined;Role-Based+Vendor+Network+Management;RFQ+%E2%86%92+Quotation+%E2%86%92+Approval+%E2%86%92+PO,+End+to+End" alt="Typing SVG">
   </a>
 </p>
 
