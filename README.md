@@ -115,7 +115,35 @@ graph TD;
 
 ## 📸 Screenshots / Demo
 
-> **Note:** Add screenshots/GIFs to `/docs/screenshots` and reference them here as `![Dashboard](docs/screenshots/dashboard.png)`
+### Account Sign-In
+![Account Sign-In](docs/screenshots/1263.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/1264.png)
+
+### Request For Quotations (RFQs)
+![Request For Quotations (RFQs)](docs/screenshots/1265.png)
+
+### Launch Request For Quotation (RFQ)
+![Launch Request For Quotation (RFQ)](docs/screenshots/1266.png)
+
+### Approval Center
+![Approval Center](docs/screenshots/1267.png)
+
+### Reports & Audit Trails
+![Reports & Audit Trails](docs/screenshots/1268.png)
+
+### Bids Comparison Engine (Select RFQ)
+![Bids Comparison Engine (Select RFQ)](docs/screenshots/1269.png)
+
+### Smart AI Procurement Recommendation (Singular Bidder)
+![Smart AI Procurement Recommendation (Singular Bidder)](docs/screenshots/1270.png)
+
+### Bids Comparison Detailed (Two Bidders)
+![Bids Comparison Detailed (Two Bidders)](docs/screenshots/1271.png)
+
+### Bids Comparison Weighted Analysis
+![Bids Comparison Weighted Analysis](docs/screenshots/1272.png)
 
 ## 🚀 Getting Started
 
